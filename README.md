@@ -15,7 +15,7 @@
 I build **WordPress websites, custom WooCommerce plugins and AI-powered tools**.
 I like small, fast, well-documented plugins that solve one real problem for store owners.
 
-- 🔌 Two plugins approved and live on WordPress.org
+- 🔌 Three plugins approved and live on WordPress.org
 - ⚡ Focus: WooCommerce, performance, order and shipping workflows
 - 🤖 Exploring AI to automate store and content tasks
 - 📝 Writing about WordPress and plugins on my blog: [devhossain.com/blog](https://devhossain.com/blog/)
@@ -26,10 +26,10 @@ I like small, fast, well-documented plugins that solve one real problem for stor
 |---|---|
 | [**Codnoxa** – COD Order Guard for WooCommerce](https://wordpress.org/plugins/codnoxa-cod-order-guard-for-woocommerce/) | Detects duplicate and risky cash-on-delivery orders before they cost you money. |
 | [**GateNoxa** – Gateway & Shipping Status for WooCommerce](https://wordpress.org/plugins/gatenoxa-gateway-shipping-status-for-woocommerce/) | Shows payment gateway and shipping status clearly for store owners. |
+| [**SpeedNoxa** – Speed Inspector for Elementor](https://wordpress.org/plugins/speednoxa-speed-inspector-for-elementor/) | Finds which Elementor widget slows your page and suggests fixes. |
 
 ## 🧪 More projects
 
-- **SpeedNoxa** – Speed inspector for Elementor
 - **Order edit/cancel window** – Let customers edit or cancel an order for a limited time
 - **AI Product Attributes Generator** – Generate WooCommerce product attributes with AI
 
