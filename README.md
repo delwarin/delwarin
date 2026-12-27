@@ -4,8 +4,8 @@
 </p>
 
 <p align="center">
-  <a href="https://devhossain.com/"><img src="https://img.shields.io/badge/Portfolio-devhossain.com-FF5A1F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-  <a href="https://profiles.wordpress.org/delwarin/"><img src="https://img.shields.io/badge/WordPress.org-delwarin-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress.org profile"></a>
+  <a href="https://devhossain.com/"><img src="assets/badges/portfolio.svg" alt="Portfolio"></a>
+  <a href="https://profiles.wordpress.org/delwarin/"><img src="assets/badges/wordpressorg.svg" alt="WordPress.org profile"></a>
 </p>
 
 ---
@@ -36,22 +36,15 @@ I like small, fast, well-documented plugins that solve one real problem for stor
 
 ## 🛠️ Tech stack
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
-![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-## 📊 GitHub stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=delwarin&show_icons=true&theme=transparent&hide_border=true&title_color=FF5A1F&icon_color=FF5A1F" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=delwarin&layout=compact&theme=transparent&hide_border=true&title_color=FF5A1F" alt="Top languages">
-</p>
+![PHP](assets/badges/php.svg)
+![WordPress](assets/badges/wordpress.svg)
+![WooCommerce](assets/badges/woocommerce.svg)
+![JavaScript](assets/badges/javascript.svg)
+![TypeScript](assets/badges/typescript.svg)
+![HTML5](assets/badges/html5.svg)
+![CSS3](assets/badges/css3.svg)
+![MySQL](assets/badges/mysql.svg)
+![Git](assets/badges/git.svg)
 
 ## 🤝 Let's work together
 
